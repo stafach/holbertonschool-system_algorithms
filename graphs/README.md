@@ -20,6 +20,7 @@ All structures are defined in `graphs.h`:
 | `2-graph_add_edge.c` | `int graph_add_edge(graph_t *graph, const char *src, const char *dest, edge_type_t type);` - adds an edge from `src` to `dest` (and from `dest` to `src` if `type` is `BIDIRECTIONAL`). Returns `1` on success, or `0` on failure (no edge created, no leak). |
 | `3-graph_delete.c` | `void graph_delete(graph_t *graph);` - frees all the vertices, their content and edges, and the graph itself. |
 | `4-depth_first.c` | `size_t depth_first_traverse(const graph_t *graph, void (*action)(const vertex_t *v, size_t depth));` - traverses the graph depth-first from its first vertex, calling `action` on each visited vertex. Returns the biggest depth, or `0` on failure. |
+| `5-breadth_first.c` | `size_t breadth_first_traverse(const graph_t *graph, void (*action)(const vertex_t *v, size_t depth));` - traverses the graph breadth-first from its first vertex, calling `action` on each visited vertex. Returns the biggest depth, or `0` on failure. |
 
 ## Compilation
 
