@@ -17,6 +17,8 @@ All structures are defined in `graphs.h`:
 | --- | --- |
 | `0-graph_create.c` | `graph_t *graph_create(void);` - allocates and initializes an empty graph. Returns a pointer to it, or `NULL` on failure. |
 | `1-graph_add_vertex.c` | `vertex_t *graph_add_vertex(graph_t *graph, const char *str);` - adds a vertex storing a copy of `str` at the end of the vertices list. Returns a pointer to the new vertex, or `NULL` on failure or if `str` is already in the graph. |
+| `2-graph_add_edge.c` | `int graph_add_edge(graph_t *graph, const char *src, const char *dest, edge_type_t type);` - adds an edge from `src` to `dest` (and from `dest` to `src` if `type` is `BIDIRECTIONAL`). Returns `1` on success, or `0` on failure (no edge created, no leak). |
+| `3-graph_delete.c` | `void graph_delete(graph_t *graph);` - frees all the vertices, their content and edges, and the graph itself. |
 
 ## Compilation
 
