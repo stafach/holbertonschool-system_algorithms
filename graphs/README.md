@@ -16,6 +16,7 @@ All structures are defined in `graphs.h`:
 | File | Description |
 | --- | --- |
 | `0-graph_create.c` | `graph_t *graph_create(void);` - allocates and initializes an empty graph. Returns a pointer to it, or `NULL` on failure. |
+| `1-graph_add_vertex.c` | `vertex_t *graph_add_vertex(graph_t *graph, const char *str);` - adds a vertex storing a copy of `str` at the end of the vertices list. Returns a pointer to the new vertex, or `NULL` on failure or if `str` is already in the graph. |
 
 ## Compilation
 
