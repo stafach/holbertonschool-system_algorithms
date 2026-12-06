@@ -1,0 +1,26 @@
+# C - Graphs
+
+Implementation of a graph data structure in C, using an adjacency linked list.
+
+## Data structures
+
+All structures are defined in `graphs.h`:
+
+* `edge_type_t` - type of connection between two vertices (`UNIDIRECTIONAL` or `BIDIRECTIONAL`)
+* `edge_t` - node in the linked list of edges of a vertex
+* `vertex_t` - node in the linked list of vertices of the graph
+* `graph_t` - the graph itself (number of vertices and head of the vertices list)
+
+## Tasks
+
+| File | Description |
+| --- | --- |
+| `0-graph_create.c` | `graph_t *graph_create(void);` - allocates and initializes an empty graph. Returns a pointer to it, or `NULL` on failure. |
+
+## Compilation
+
+```
+gcc -Wall -Wextra -Werror -pedantic 0-main.c 0-graph_create.c -o 0-graph_create
+```
+
+Compiled on Ubuntu 20.04 LTS with `gcc 9.4.0`.
